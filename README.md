@@ -4,6 +4,7 @@
 # <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Hi.gif" width="25px"> Oi, eu sou Hugo Nicolau
 
 - 💻 Desenvolvedor backend (Node.js, NestJS, TypeScript) e estudante de Ciência da Computação na UFJF.
+- 🤖 Uso IA no dia a dia de desenvolvimento há ~2 anos: Claude/Claude Code (agentes, skills, plugins) e integração com a API da OpenAI.
 - 🌱 Atualmente estudando system design, sistemas distribuídos e algoritmos (Maratona de Programação/ICPC).
 - 👀 Tenho interesse em idiomas, viagens, mangás/webtoons, YouTube, aprender e ensinar programação.
 - 💞️ Quero colaborar em projetos open source e produzir conteúdo.
@@ -32,6 +33,11 @@
 **Ferramentas:** <br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
 
+**IA:** <br/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenAI_API_(Whisper_%2B_GPT)-412991?style=for-the-badge" />
+
 ## Caso queira me contatar
 
 [<img src="https://img.shields.io/badge/youtube-%23E60023.svg?&style=for-the-badge&logo=youtube&logoColor=white" />](https://www.youtube.com/@hugo_nicolau)
@@ -46,6 +52,7 @@
 # <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Hi.gif" width="25px"> Hi, I’m Hugo Nicolau
 
 - 💻 Backend developer (Node.js, NestJS, TypeScript) and Computer Science student at UFJF (Brazil).
+- 🤖 AI-assisted development daily for ~2 years: Claude/Claude Code (agents, skills, plugins) and OpenAI API integrations.
 - 🌱 Currently studying system design, distributed systems and algorithms (competitive programming/ICPC).
 - 👀 I’m interested in languages, travel, mangas/webtoons, YouTube, learning and teaching programming.
 - 💞️ I’m looking to collaborate on open source and produce content.
@@ -73,6 +80,11 @@
 
 **Tools:** <br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+
+**AI:** <br/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenAI_API_(Whisper_%2B_GPT)-412991?style=for-the-badge" />
 
 ## Reach me
 
