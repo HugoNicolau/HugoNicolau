@@ -4,7 +4,7 @@
 # <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Hi.gif" width="25px"> Oi, eu sou Hugo Nicolau
 
 - 💻 Desenvolvedor backend (Node.js, NestJS, TypeScript) e estudante de Ciência da Computação na UFJF.
-- 🤖 Uso IA no dia a dia de desenvolvimento há ~2 anos: Claude/Claude Code (agentes, skills, plugins) e integração com a API da OpenAI.
+- 🤖 Desenvolvimento agêntico com Claude Code e outros agent harnesses: skills, plugins, agentes autônomos e entregas ponta a ponta assistidas por IA (uso diário há ~2 anos).
 - 🌱 Atualmente estudando system design, sistemas distribuídos e algoritmos (Maratona de Programação/ICPC).
 - 👀 Tenho interesse em idiomas, viagens, mangás/webtoons, YouTube, aprender e ensinar programação.
 - 💞️ Quero colaborar em projetos open source e produzir conteúdo.
@@ -52,7 +52,7 @@
 # <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Hi.gif" width="25px"> Hi, I’m Hugo Nicolau
 
 - 💻 Backend developer (Node.js, NestJS, TypeScript) and Computer Science student at UFJF (Brazil).
-- 🤖 AI-assisted development daily for ~2 years: Claude/Claude Code (agents, skills, plugins) and OpenAI API integrations.
+- 🤖 Agentic development with Claude Code and other agent harnesses: skills, plugins, autonomous agents, and AI-assisted delivery end to end (daily for ~2 years).
 - 🌱 Currently studying system design, distributed systems and algorithms (competitive programming/ICPC).
 - 👀 I’m interested in languages, travel, mangas/webtoons, YouTube, learning and teaching programming.
 - 💞️ I’m looking to collaborate on open source and produce content.
