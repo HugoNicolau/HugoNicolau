@@ -1,68 +1,36 @@
 <details>
 <summary>PORTUGUESE VERSION</summary>
 
-          
-# <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="25px"> Oi, eu sou Hugo Nicolau
+# <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Hi.gif" width="25px"> Oi, eu sou Hugo Nicolau
 
-          
-- 👀 Eu tenho interesse em idiomas, viagens, mangás/webtoons, YouTube, aprender e ensinar programação.
-- 🌱 Atualmente estou fazendo um projeto relacionado a livros e aprendendo novas tecnologias.
-- 💞️ Estou procurando colaborar em projetos de código aberto, aprender idiomas e produzir conteúdo.
-- 📫 Sou brasileiro, falo português, inglês e atualmente estou estudando francês.
-<br/>
-
+- 💻 Desenvolvedor backend (Node.js, NestJS, TypeScript) e estudante de Ciência da Computação na UFJF.
+- 🌱 Atualmente estudando system design, sistemas distribuídos e algoritmos (Maratona de Programação/ICPC).
+- 👀 Tenho interesse em idiomas, viagens, mangás/webtoons, YouTube, aprender e ensinar programação.
+- 💞️ Quero colaborar em projetos open source e produzir conteúdo.
+- 📫 Sou brasileiro, falo português e inglês e estou estudando francês.
 
 ## Minhas estatísticas
-[![wakatime](https://wakatime.com/badge/user/502fa432-c86c-4ff9-9183-cdf588b7b830.svg)](https://wakatime.com/@502fa432-c86c-4ff9-9183-cdf588b7b830)
-<br/>
-![Top Langs](https://wakatime.com/share/@Nicolau/efb7a5d6-4eec-412a-835c-6e0639340a13.svg)
 
-<br/>
-<br/>
+[![wakatime](https://wakatime.com/badge/user/502fa432-c86c-4ff9-9183-cdf588b7b830.svg)](https://wakatime.com/@502fa432-c86c-4ff9-9183-cdf588b7b830)
+
+<img alt="Top Langs" width="600px" src="https://wakatime.com/share/@Nicolau/efb7a5d6-4eec-412a-835c-6e0639340a13.png" />
 
 ## Linguagens e ferramentas
 
-<img align="left" alt="Visual Studio Code" width="26px" title="Visual Studio Code" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="HTML5" width="26px" title="HTML5" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="26px" title="CSS3" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" alt="JavaScript" width="26px" title="JavaScript" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<img align="left" alt="TypeScript" width="26px" title="TypeScript" 
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
-<img align="left" alt="React" width="26px" title="React"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-<img align="left" alt="Node.js" width="26px" title="Node.js"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-<img align="left" alt="Express.js" width="26px" title="Express.js"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" />
-<img align="left" alt="Mongo DB" width="26px" title="Mongo DB"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" />
-<img align="left" alt="PostgreSQL" width="26px" title="PostgreSQL"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
-<img align="left" alt="Jest" width="26px" title="Jest"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" />
-<img align="left" alt="Docker" width="26px" title="Docker"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" />
-<img align="left" alt="Redis" width="26px" title="Redis"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-plain-wordmark.svg" />
-<img align="left" alt="Amazon Web Services (AWS)" width="26px" title="Amazon Web Services (AWS)"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg">
-<img align="left" alt="Trello" width="26px" title="Trello"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" />
-<img align="left" alt="Figma" width="26px" title="Figma"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" />
-<img align="left" alt="Slack" width="26px" title="Slack"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/slack/slack-original.svg" />  
-<img align="left" alt="Git" width="26px" title="Git"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />  
-<img align="left" alt="GitHub" width="26px" title="GitHub"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />  
-<img align="left" alt="C" width="26px" title="C"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-plain.svg" />
-          
-<br/>
-<br/>
-<br/>
+**Linguagens:** <br/>
+<img src="https://skillicons.dev/icons?i=ts,js,java,c,cpp,html,css" />
 
+**Backend e bancos de dados:** <br/>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb,redis,supabase" />
+
+**Cloud e DevOps:** <br/>
+<img src="https://skillicons.dev/icons?i=docker,aws,gcp,cloudflare,githubactions,azure,linux" />
+
+**Frontend e testes:** <br/>
+<img src="https://skillicons.dev/icons?i=react,astro,tailwind,threejs,jest,vitest" />
+
+**Ferramentas:** <br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
 
 ## Caso queira me contatar
 
@@ -70,74 +38,41 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-plain.svg" />
 [<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/hugo-nicolau/)
 [<img src="https://img.shields.io/badge/-gmail-2EC866?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:nicolau.hugogiles@gmail.com)
 
-
 </details>
 
 <details open="true">
 <summary>ENGLISH VERSION</summary>
 
-          
-# <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="25px"> Hi, I’m Hugo Nicolau
+# <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Hi.gif" width="25px"> Hi, I’m Hugo Nicolau
 
-
-- 👀 I’m interested in languages, travel, mangas/webtoons, youtube, learn and teach programming.
-- 🌱 I’m currently creating a new project related to books and learning new technologies on my own.
-- 💞️ I’m looking to collaborate on open source, learn languages, and produce content.
-- 📫 I'm Brazilian and I speak Portuguese, and English and currently studying French.
-<br/>
-
+- 💻 Backend developer (Node.js, NestJS, TypeScript) and Computer Science student at UFJF (Brazil).
+- 🌱 Currently studying system design, distributed systems and algorithms (competitive programming/ICPC).
+- 👀 I’m interested in languages, travel, mangas/webtoons, YouTube, learning and teaching programming.
+- 💞️ I’m looking to collaborate on open source and produce content.
+- 📫 I’m Brazilian, I speak Portuguese and English, and I’m currently studying French.
 
 ## My stats
-[![wakatime](https://wakatime.com/badge/user/502fa432-c86c-4ff9-9183-cdf588b7b830.svg)](https://wakatime.com/@502fa432-c86c-4ff9-9183-cdf588b7b830)
-<br/>
-![Top Langs](https://wakatime.com/share/@Nicolau/efb7a5d6-4eec-412a-835c-6e0639340a13.svg)
 
-<br/>
-<br/>
+[![wakatime](https://wakatime.com/badge/user/502fa432-c86c-4ff9-9183-cdf588b7b830.svg)](https://wakatime.com/@502fa432-c86c-4ff9-9183-cdf588b7b830)
+
+<img alt="Top Langs" width="600px" src="https://wakatime.com/share/@Nicolau/efb7a5d6-4eec-412a-835c-6e0639340a13.png" />
 
 ## Languages and Tools
 
-<img align="left" alt="Visual Studio Code" width="26px" title="Visual Studio Code" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="HTML5" width="26px" title="HTML5" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="26px" title="CSS3" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" alt="JavaScript" width="26px" title="JavaScript" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<img align="left" alt="TypeScript" width="26px" title="TypeScript" 
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
-<img align="left" alt="React" width="26px" title="React"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-<img align="left" alt="Node.js" width="26px" title="Node.js"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-<img align="left" alt="Express.js" width="26px" title="Express.js"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" />
-<img align="left" alt="Mongo DB" width="26px" title="Mongo DB"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" />
-<img align="left" alt="PostgreSQL" width="26px" title="PostgreSQL"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
-<img align="left" alt="Jest" width="26px" title="Jest"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" />
-<img align="left" alt="Docker" width="26px" title="Docker"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" />
-<img align="left" alt="Redis" width="26px" title="Redis"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-plain-wordmark.svg" />
-<img align="left" alt="Amazon Web Services (AWS)" width="26px" title="Amazon Web Services (AWS)"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg">
-<img align="left" alt="Trello" width="26px" title="Trello"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" />
-<img align="left" alt="Figma" width="26px" title="Figma"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" />
-<img align="left" alt="Slack" width="26px" title="Slack"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/slack/slack-original.svg" />  
-<img align="left" alt="Git" width="26px" title="Git"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />  
-<img align="left" alt="GitHub" width="26px" title="GitHub"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />  
-<img align="left" alt="C" width="26px" title="C"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-plain.svg" />
-          
-<br/>
-<br/>
-<br/>
+**Languages:** <br/>
+<img src="https://skillicons.dev/icons?i=ts,js,java,c,cpp,html,css" />
 
+**Backend & databases:** <br/>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb,redis,supabase" />
+
+**Cloud & DevOps:** <br/>
+<img src="https://skillicons.dev/icons?i=docker,aws,gcp,cloudflare,githubactions,azure,linux" />
+
+**Frontend & testing:** <br/>
+<img src="https://skillicons.dev/icons?i=react,astro,tailwind,threejs,jest,vitest" />
+
+**Tools:** <br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
 
 ## Reach me
 
@@ -146,7 +81,3 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-plain.svg" />
 [<img src="https://img.shields.io/badge/-gmail-2EC866?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:nicolau.hugogiles@gmail.com)
 
 </details>
-<!---
-HugoNicolau/HugoNicolau is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
